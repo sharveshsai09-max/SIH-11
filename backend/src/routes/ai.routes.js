@@ -1,0 +1,1 @@
+import {Router} from 'express';import {categorize} from '../services/ai.service.js';const r=Router();r.post('/categorize',async(req,res)=>{try{res.json(await categorize(req.body.description))}catch(e){res.status(400).json({error:e.message})}});export default r;

@@ -1,0 +1,5 @@
+[
+ {"problem_code":"watersupply_001","category":"Water Resources","district":"Ranchi","description":"Drinking water supply is unavailable in a village for several days.","status":"Under Review"},
+ {"problem_code":"roadpothole_001","category":"Roads & Transport","district":"Dhanbad","description":"Large potholes are creating unsafe travel conditions on a main road.","status":"Assigned"},
+ {"problem_code":"schoolaccess_001","category":"Education","district":"Dumka","description":"Students lack safe access to a government school during monsoon.","status":"In Progress"}
+]
